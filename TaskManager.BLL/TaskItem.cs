@@ -1,0 +1,11 @@
+namespace TaskManager.BLL;
+
+// The task as the UI sees it. The UI never sees TaskEntity.
+public class TaskItem
+{
+    public int Id { get; set; }
+    public string Title { get; set; } = "";
+    public string Description { get; set; } = "";
+    public DateTime? DueDate { get; set; }
+    public bool IsDone { get; set; }
+}

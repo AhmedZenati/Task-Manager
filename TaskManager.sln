@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskManager.DAL", "TaskManager.DAL\TaskManager.DAL.csproj", "{F4FBA3F7-815A-4CD2-9AFC-5393AAFE3FF3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskManager.BLL", "TaskManager.BLL\TaskManager.BLL.csproj", "{EF397217-C276-4028-81D0-6EADD94BF8DC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskManager.UI", "TaskManager.UI\TaskManager.UI.csproj", "{62919FA3-74C8-4DBD-8131-5EFE927454D1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F4FBA3F7-815A-4CD2-9AFC-5393AAFE3FF3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F4FBA3F7-815A-4CD2-9AFC-5393AAFE3FF3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F4FBA3F7-815A-4CD2-9AFC-5393AAFE3FF3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F4FBA3F7-815A-4CD2-9AFC-5393AAFE3FF3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EF397217-C276-4028-81D0-6EADD94BF8DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF397217-C276-4028-81D0-6EADD94BF8DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF397217-C276-4028-81D0-6EADD94BF8DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF397217-C276-4028-81D0-6EADD94BF8DC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{62919FA3-74C8-4DBD-8131-5EFE927454D1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62919FA3-74C8-4DBD-8131-5EFE927454D1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62919FA3-74C8-4DBD-8131-5EFE927454D1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62919FA3-74C8-4DBD-8131-5EFE927454D1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
