@@ -22,3 +22,17 @@ D:\Mine\TaskManager\TaskManager.DAL\obj\Debug\net8.0\TaskManager.DAL.dll
 D:\Mine\TaskManager\TaskManager.DAL\obj\Debug\net8.0\refint\TaskManager.DAL.dll
 D:\Mine\TaskManager\TaskManager.DAL\obj\Debug\net8.0\TaskManager.DAL.pdb
 D:\Mine\TaskManager\TaskManager.DAL\obj\Debug\net8.0\ref\TaskManager.DAL.dll
+D:\Informatique\Academics\Master\modules_materials\MCLDP\TP\repo\Task-Manager\TaskManager.DAL\bin\Debug\net8.0\TaskManager.DAL.deps.json
+D:\Informatique\Academics\Master\modules_materials\MCLDP\TP\repo\Task-Manager\TaskManager.DAL\bin\Debug\net8.0\TaskManager.DAL.dll
+D:\Informatique\Academics\Master\modules_materials\MCLDP\TP\repo\Task-Manager\TaskManager.DAL\bin\Debug\net8.0\TaskManager.DAL.pdb
+D:\Informatique\Academics\Master\modules_materials\MCLDP\TP\repo\Task-Manager\TaskManager.DAL\obj\Debug\net8.0\TaskManager.DAL.csproj.AssemblyReference.cache
+D:\Informatique\Academics\Master\modules_materials\MCLDP\TP\repo\Task-Manager\TaskManager.DAL\obj\Debug\net8.0\TaskManager.DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Informatique\Academics\Master\modules_materials\MCLDP\TP\repo\Task-Manager\TaskManager.DAL\obj\Debug\net8.0\TaskManager.DAL.AssemblyInfoInputs.cache
+D:\Informatique\Academics\Master\modules_materials\MCLDP\TP\repo\Task-Manager\TaskManager.DAL\obj\Debug\net8.0\TaskManager.DAL.AssemblyInfo.cs
+D:\Informatique\Academics\Master\modules_materials\MCLDP\TP\repo\Task-Manager\TaskManager.DAL\obj\Debug\net8.0\TaskManager.DAL.csproj.CoreCompileInputs.cache
+D:\Informatique\Academics\Master\modules_materials\MCLDP\TP\repo\Task-Manager\TaskManager.DAL\obj\Debug\net8.0\TaskManager.DAL.sourcelink.json
+D:\Informatique\Academics\Master\modules_materials\MCLDP\TP\repo\Task-Manager\TaskManager.DAL\obj\Debug\net8.0\TaskManager.DAL.dll
+D:\Informatique\Academics\Master\modules_materials\MCLDP\TP\repo\Task-Manager\TaskManager.DAL\obj\Debug\net8.0\refint\TaskManager.DAL.dll
+D:\Informatique\Academics\Master\modules_materials\MCLDP\TP\repo\Task-Manager\TaskManager.DAL\obj\Debug\net8.0\TaskManager.DAL.pdb
+D:\Informatique\Academics\Master\modules_materials\MCLDP\TP\repo\Task-Manager\TaskManager.DAL\obj\Debug\net8.0\ref\TaskManager.DAL.dll
+D:\Informatique\Academics\Master\modules_materials\MCLDP\TP\repo\Task-Manager\TaskManager.DAL\obj\Debug\net8.0\TaskMana.8D17F647.Up2Date
