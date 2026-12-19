@@ -1,0 +1,21 @@
+
+# Visual Studio
+.vs/
+
+# Build results
+bin/
+obj/
+
+# .NET build folders
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio user settings
+*.user
+*.suo
+
+# Visual Studio cache
+*.vsidx
+
+# Logs
+*.log
