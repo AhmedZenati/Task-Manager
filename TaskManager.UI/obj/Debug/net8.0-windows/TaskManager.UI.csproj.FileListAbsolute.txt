@@ -108,3 +108,4 @@ D:\Mine\TaskManager\TaskManager.UI\obj\Debug\net8.0-windows\TaskManager.UI.genru
 D:\Mine\TaskManager\TaskManager.UI\obj\Debug\net8.0-windows\ref\TaskManager.UI.dll
 D:\Mine\TaskManager\TaskManager.UI\obj\Debug\net8.0-windows\TaskManager.UI.MainForm.resources
 D:\Mine\TaskManager\TaskManager.UI\obj\Debug\net8.0-windows\TaskManager.UI.csproj.GenerateResource.cache
+D:\Mine\TaskManager\TaskManager.UI\obj\Debug\net8.0-windows\TaskManager.UI.sourcelink.json

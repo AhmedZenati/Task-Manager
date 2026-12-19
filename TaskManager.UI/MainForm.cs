@@ -60,7 +60,7 @@ public class MainForm : Form
         btnDone.SetBounds(280, 100, 100, 28);
         btnDone.Click += btnDone_Click;
 
-        // Strategy: the user picks which sorting strategy to use
+       
         cboSort.SetBounds(455, 102, 130, 23);
         cboSort.DropDownStyle = ComboBoxStyle.DropDownList;
         cboSort.DisplayMember = "Name";
@@ -86,7 +86,7 @@ public class MainForm : Form
         grid.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
         grid.SelectionChanged += grid_SelectionChanged;
 
-        Controls.Add(grid);    // Fill control first
+        Controls.Add(grid);    
         Controls.Add(panel);
     }
 
