@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "D:\\Mine\\TaskManager\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{EF397217-C276-4028-81D0-6EADD94BF8DC}|TaskManager.BLL\\TaskManager.BLL.csproj|d:\\mine\\taskmanager\\taskmanager.bll\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF397217-C276-4028-81D0-6EADD94BF8DC}|TaskManager.BLL\\TaskManager.BLL.csproj|solutionrelative:taskmanager.bll\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{62919FA3-74C8-4DBD-8131-5EFE927454D1}|TaskManager.UI\\TaskManager.UI.csproj|d:\\mine\\taskmanager\\taskmanager.ui\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{62919FA3-74C8-4DBD-8131-5EFE927454D1}|TaskManager.UI\\TaskManager.UI.csproj|solutionrelative:taskmanager.ui\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{62919FA3-74C8-4DBD-8131-5EFE927454D1}|TaskManager.UI\\TaskManager.UI.csproj|d:\\mine\\taskmanager\\taskmanager.ui\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{62919FA3-74C8-4DBD-8131-5EFE927454D1}|TaskManager.UI\\TaskManager.UI.csproj|solutionrelative:taskmanager.ui\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EF397217-C276-4028-81D0-6EADD94BF8DC}|TaskManager.BLL\\TaskManager.BLL.csproj|d:\\mine\\taskmanager\\taskmanager.bll\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EF397217-C276-4028-81D0-6EADD94BF8DC}|TaskManager.BLL\\TaskManager.BLL.csproj|solutionrelative:taskmanager.bll\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EF397217-C276-4028-81D0-6EADD94BF8DC}|TaskManager.BLL\\TaskManager.BLL.csproj|d:\\mine\\taskmanager\\taskmanager.bll\\itasksortstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -54,29 +54,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "MainForm.cs [Design]",
-              "DocumentMoniker": "D:\\Mine\\TaskManager\\TaskManager.UI\\MainForm.cs",
-              "RelativeDocumentMoniker": "TaskManager.UI\\MainForm.cs",
-              "ToolTip": "D:\\Mine\\TaskManager\\TaskManager.UI\\MainForm.cs [Design]",
-              "RelativeToolTip": "TaskManager.UI\\MainForm.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-15T16:43:55.11Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "TaskService.cs",
               "DocumentMoniker": "D:\\Mine\\TaskManager\\TaskManager.BLL\\TaskService.cs",
               "RelativeDocumentMoniker": "TaskManager.BLL\\TaskService.cs",
               "ToolTip": "D:\\Mine\\TaskManager\\TaskManager.BLL\\TaskService.cs",
               "RelativeToolTip": "TaskManager.BLL\\TaskService.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAnwBAAAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAnwBIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-15T16:35:55.645Z",
               "EditorCaption": ""
@@ -122,16 +110,28 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "MainForm.cs",
               "DocumentMoniker": "D:\\Mine\\TaskManager\\TaskManager.UI\\MainForm.cs",
               "RelativeDocumentMoniker": "TaskManager.UI\\MainForm.cs",
               "ToolTip": "D:\\Mine\\TaskManager\\TaskManager.UI\\MainForm.cs",
               "RelativeToolTip": "TaskManager.UI\\MainForm.cs",
-              "ViewState": "AgIAADAAAAAAAAAAAAAYwEcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAADQAAAAAAAAAAAAswEcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-15T16:36:22.57Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "D:\\Mine\\TaskManager\\TaskManager.UI\\MainForm.cs",
+              "RelativeDocumentMoniker": "TaskManager.UI\\MainForm.cs",
+              "ToolTip": "D:\\Mine\\TaskManager\\TaskManager.UI\\MainForm.cs [Design]",
+              "RelativeToolTip": "TaskManager.UI\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T16:43:55.11Z",
+              "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",

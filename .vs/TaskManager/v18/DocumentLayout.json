@@ -3,20 +3,24 @@
   "WorkspaceRootPath": "D:\\Mine\\TaskManager\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EF397217-C276-4028-81D0-6EADD94BF8DC}|TaskManager.BLL\\TaskManager.BLL.csproj|d:\\mine\\taskmanager\\taskmanager.bll\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EF397217-C276-4028-81D0-6EADD94BF8DC}|TaskManager.BLL\\TaskManager.BLL.csproj|solutionrelative:taskmanager.bll\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F4FBA3F7-815A-4CD2-9AFC-5393AAFE3FF3}|TaskManager.DAL\\TaskManager.DAL.csproj|d:\\mine\\taskmanager\\taskmanager.dal\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4FBA3F7-815A-4CD2-9AFC-5393AAFE3FF3}|TaskManager.DAL\\TaskManager.DAL.csproj|solutionrelative:taskmanager.dal\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4FBA3F7-815A-4CD2-9AFC-5393AAFE3FF3}|TaskManager.DAL\\TaskManager.DAL.csproj|d:\\mine\\taskmanager\\taskmanager.dal\\taskdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4FBA3F7-815A-4CD2-9AFC-5393AAFE3FF3}|TaskManager.DAL\\TaskManager.DAL.csproj|solutionrelative:taskmanager.dal\\taskdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4FBA3F7-815A-4CD2-9AFC-5393AAFE3FF3}|TaskManager.DAL\\TaskManager.DAL.csproj|d:\\mine\\taskmanager\\taskmanager.dal\\taskentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4FBA3F7-815A-4CD2-9AFC-5393AAFE3FF3}|TaskManager.DAL\\TaskManager.DAL.csproj|solutionrelative:taskmanager.dal\\taskentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{62919FA3-74C8-4DBD-8131-5EFE927454D1}|TaskManager.UI\\TaskManager.UI.csproj|d:\\mine\\taskmanager\\taskmanager.ui\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{62919FA3-74C8-4DBD-8131-5EFE927454D1}|TaskManager.UI\\TaskManager.UI.csproj|solutionrelative:taskmanager.ui\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{62919FA3-74C8-4DBD-8131-5EFE927454D1}|TaskManager.UI\\TaskManager.UI.csproj|d:\\mine\\taskmanager\\taskmanager.ui\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{62919FA3-74C8-4DBD-8131-5EFE927454D1}|TaskManager.UI\\TaskManager.UI.csproj|solutionrelative:taskmanager.ui\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EF397217-C276-4028-81D0-6EADD94BF8DC}|TaskManager.BLL\\TaskManager.BLL.csproj|d:\\mine\\taskmanager\\taskmanager.bll\\itasksortstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EF397217-C276-4028-81D0-6EADD94BF8DC}|TaskManager.BLL\\TaskManager.BLL.csproj|solutionrelative:taskmanager.bll\\itasksortstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EF397217-C276-4028-81D0-6EADD94BF8DC}|TaskManager.BLL\\TaskManager.BLL.csproj|d:\\mine\\taskmanager\\taskmanager.bll\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF397217-C276-4028-81D0-6EADD94BF8DC}|TaskManager.BLL\\TaskManager.BLL.csproj|solutionrelative:taskmanager.bll\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EF397217-C276-4028-81D0-6EADD94BF8DC}|TaskManager.BLL\\TaskManager.BLL.csproj|d:\\mine\\taskmanager\\taskmanager.bll\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -35,16 +39,12 @@
       "RelativeMoniker": "D:0:0:{EF397217-C276-4028-81D0-6EADD94BF8DC}|TaskManager.BLL\\TaskManager.BLL.csproj|solutionrelative:taskmanager.bll\\sortbyduedate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F4FBA3F7-815A-4CD2-9AFC-5393AAFE3FF3}|TaskManager.DAL\\TaskManager.DAL.csproj|d:\\mine\\taskmanager\\taskmanager.dal\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F4FBA3F7-815A-4CD2-9AFC-5393AAFE3FF3}|TaskManager.DAL\\TaskManager.DAL.csproj|solutionrelative:taskmanager.dal\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EF397217-C276-4028-81D0-6EADD94BF8DC}|TaskManager.BLL\\TaskManager.BLL.csproj|d:\\mine\\taskmanager\\taskmanager.bll\\itasksortstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF397217-C276-4028-81D0-6EADD94BF8DC}|TaskManager.BLL\\TaskManager.BLL.csproj|solutionrelative:taskmanager.bll\\itasksortstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F4FBA3F7-815A-4CD2-9AFC-5393AAFE3FF3}|TaskManager.DAL\\TaskManager.DAL.csproj|d:\\mine\\taskmanager\\taskmanager.dal\\taskentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F4FBA3F7-815A-4CD2-9AFC-5393AAFE3FF3}|TaskManager.DAL\\TaskManager.DAL.csproj|solutionrelative:taskmanager.dal\\taskentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F4FBA3F7-815A-4CD2-9AFC-5393AAFE3FF3}|TaskManager.DAL\\TaskManager.DAL.csproj|d:\\mine\\taskmanager\\taskmanager.dal\\taskdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F4FBA3F7-815A-4CD2-9AFC-5393AAFE3FF3}|TaskManager.DAL\\TaskManager.DAL.csproj|solutionrelative:taskmanager.dal\\taskdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{62919FA3-74C8-4DBD-8131-5EFE927454D1}|TaskManager.UI\\TaskManager.UI.csproj|D:\\Mine\\TaskManager\\taskmanager.ui\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{62919FA3-74C8-4DBD-8131-5EFE927454D1}|TaskManager.UI\\TaskManager.UI.csproj|solutionrelative:taskmanager.ui\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -54,24 +54,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "TaskService.cs",
               "DocumentMoniker": "D:\\Mine\\TaskManager\\TaskManager.BLL\\TaskService.cs",
               "RelativeDocumentMoniker": "TaskManager.BLL\\TaskService.cs",
               "ToolTip": "D:\\Mine\\TaskManager\\TaskManager.BLL\\TaskService.cs",
               "RelativeToolTip": "TaskManager.BLL\\TaskService.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAnwBIAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAADoAAAAAAAAAAAAwwBIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-15T16:35:55.645Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "SortByTitle.cs",
               "DocumentMoniker": "D:\\Mine\\TaskManager\\TaskManager.BLL\\SortByTitle.cs",
               "RelativeDocumentMoniker": "TaskManager.BLL\\SortByTitle.cs",
@@ -84,58 +84,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "SortByStatus.cs",
-              "DocumentMoniker": "D:\\Mine\\TaskManager\\TaskManager.BLL\\SortByStatus.cs",
-              "RelativeDocumentMoniker": "TaskManager.BLL\\SortByStatus.cs",
-              "ToolTip": "D:\\Mine\\TaskManager\\TaskManager.BLL\\SortByStatus.cs",
-              "RelativeToolTip": "TaskManager.BLL\\SortByStatus.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-15T16:35:48.72Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "SortByDueDate.cs",
-              "DocumentMoniker": "D:\\Mine\\TaskManager\\TaskManager.BLL\\SortByDueDate.cs",
-              "RelativeDocumentMoniker": "TaskManager.BLL\\SortByDueDate.cs",
-              "ToolTip": "D:\\Mine\\TaskManager\\TaskManager.BLL\\SortByDueDate.cs",
-              "RelativeToolTip": "TaskManager.BLL\\SortByDueDate.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-15T16:35:46.394Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "MainForm.cs",
-              "DocumentMoniker": "D:\\Mine\\TaskManager\\TaskManager.UI\\MainForm.cs",
-              "RelativeDocumentMoniker": "TaskManager.UI\\MainForm.cs",
-              "ToolTip": "D:\\Mine\\TaskManager\\TaskManager.UI\\MainForm.cs",
-              "RelativeToolTip": "TaskManager.UI\\MainForm.cs",
-              "ViewState": "AgIAADQAAAAAAAAAAAAswEcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-15T16:36:22.57Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "MainForm.cs [Design]",
-              "DocumentMoniker": "D:\\Mine\\TaskManager\\TaskManager.UI\\MainForm.cs",
-              "RelativeDocumentMoniker": "TaskManager.UI\\MainForm.cs",
-              "ToolTip": "D:\\Mine\\TaskManager\\TaskManager.UI\\MainForm.cs [Design]",
-              "RelativeToolTip": "TaskManager.UI\\MainForm.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-15T16:43:55.11Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "TaskItem.cs",
               "DocumentMoniker": "D:\\Mine\\TaskManager\\TaskManager.BLL\\TaskItem.cs",
               "RelativeDocumentMoniker": "TaskManager.BLL\\TaskItem.cs",
@@ -149,32 +98,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "ITaskSortStrategy.cs",
-              "DocumentMoniker": "D:\\Mine\\TaskManager\\TaskManager.BLL\\ITaskSortStrategy.cs",
-              "RelativeDocumentMoniker": "TaskManager.BLL\\ITaskSortStrategy.cs",
-              "ToolTip": "D:\\Mine\\TaskManager\\TaskManager.BLL\\ITaskSortStrategy.cs",
-              "RelativeToolTip": "TaskManager.BLL\\ITaskSortStrategy.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAATAAAAAAAAAA==",
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\Mine\\TaskManager\\TaskManager.UI\\MainForm.cs",
+              "RelativeDocumentMoniker": "TaskManager.UI\\MainForm.cs",
+              "ToolTip": "D:\\Mine\\TaskManager\\TaskManager.UI\\MainForm.cs",
+              "RelativeToolTip": "TaskManager.UI\\MainForm.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAUwAQAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-15T16:35:44.733Z",
+              "WhenOpened": "2026-11-15T16:36:22.57Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Database.cs",
-              "DocumentMoniker": "D:\\Mine\\TaskManager\\TaskManager.DAL\\Database.cs",
-              "RelativeDocumentMoniker": "TaskManager.DAL\\Database.cs",
-              "ToolTip": "D:\\Mine\\TaskManager\\TaskManager.DAL\\Database.cs",
-              "RelativeToolTip": "TaskManager.DAL\\Database.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-15T16:35:39.255Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 2,
               "Title": "TaskEntity.cs",
               "DocumentMoniker": "D:\\Mine\\TaskManager\\TaskManager.DAL\\TaskEntity.cs",
               "RelativeDocumentMoniker": "TaskManager.DAL\\TaskEntity.cs",
@@ -187,16 +123,79 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 1,
               "Title": "TaskDal.cs",
               "DocumentMoniker": "D:\\Mine\\TaskManager\\TaskManager.DAL\\TaskDal.cs",
               "RelativeDocumentMoniker": "TaskManager.DAL\\TaskDal.cs",
               "ToolTip": "D:\\Mine\\TaskManager\\TaskManager.DAL\\TaskDal.cs",
               "RelativeToolTip": "TaskManager.DAL\\TaskDal.cs",
-              "ViewState": "AgIAAC8AAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-15T16:35:33.348Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Database.cs",
+              "DocumentMoniker": "D:\\Mine\\TaskManager\\TaskManager.DAL\\Database.cs",
+              "RelativeDocumentMoniker": "TaskManager.DAL\\Database.cs",
+              "ToolTip": "D:\\Mine\\TaskManager\\TaskManager.DAL\\Database.cs",
+              "RelativeToolTip": "TaskManager.DAL\\Database.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA6wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T16:35:39.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SortByStatus.cs",
+              "DocumentMoniker": "D:\\Mine\\TaskManager\\TaskManager.BLL\\SortByStatus.cs",
+              "RelativeDocumentMoniker": "TaskManager.BLL\\SortByStatus.cs",
+              "ToolTip": "D:\\Mine\\TaskManager\\TaskManager.BLL\\SortByStatus.cs",
+              "RelativeToolTip": "TaskManager.BLL\\SortByStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T16:35:48.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SortByDueDate.cs",
+              "DocumentMoniker": "D:\\Mine\\TaskManager\\TaskManager.BLL\\SortByDueDate.cs",
+              "RelativeDocumentMoniker": "TaskManager.BLL\\SortByDueDate.cs",
+              "ToolTip": "D:\\Mine\\TaskManager\\TaskManager.BLL\\SortByDueDate.cs",
+              "RelativeToolTip": "TaskManager.BLL\\SortByDueDate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T16:35:46.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ITaskSortStrategy.cs",
+              "DocumentMoniker": "D:\\Mine\\TaskManager\\TaskManager.BLL\\ITaskSortStrategy.cs",
+              "RelativeDocumentMoniker": "TaskManager.BLL\\ITaskSortStrategy.cs",
+              "ToolTip": "D:\\Mine\\TaskManager\\TaskManager.BLL\\ITaskSortStrategy.cs",
+              "RelativeToolTip": "TaskManager.BLL\\ITaskSortStrategy.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T16:35:44.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "D:\\Mine\\TaskManager\\TaskManager.UI\\MainForm.cs",
+              "RelativeDocumentMoniker": "TaskManager.UI\\MainForm.cs",
+              "ToolTip": "D:\\Mine\\TaskManager\\TaskManager.UI\\MainForm.cs [Design]",
+              "RelativeToolTip": "TaskManager.UI\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T16:43:55.11Z"
             }
           ]
         }
