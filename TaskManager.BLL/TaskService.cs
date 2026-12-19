@@ -6,7 +6,14 @@ namespace TaskManager.BLL;
 // The UI talks only to this class. Validation, mapping, sorting and the DAL are hidden behind it.
 public class TaskService
 {
-    private readonly TaskDal _dal = new TaskDal();
+    private readonly ITaskDal _dal;
+
+    public TaskService() : this(new CachingTaskDal(new TaskDal())) { }
+
+    public TaskService(ITaskDal dal)
+    {
+        _dal = dal;
+    }
 
     public List<TaskItem> GetAll(ITaskSortStrategy strategy)
     {

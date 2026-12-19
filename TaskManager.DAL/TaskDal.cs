@@ -2,7 +2,7 @@ using Microsoft.Data.SqlClient;
 
 namespace TaskManager.DAL;
 
-public class TaskDal
+public class TaskDal : ITaskDal
 {
     public List<TaskEntity> GetAll()
     {
